@@ -39,9 +39,9 @@ Ver [exemplo.pdf](exemplo.pdf) para um exemplo gerado com este template (Portugu
 
 ## Status
 
-Builds PDFs for both templates in CI and uploads them as artifacts on each push to `main` branch and on each new release.
+CI builds both template PDFs and uploads them as workflow artifacts on pushes to `main` and on pull requests.
 
-Releases can include Overleaf-ready zip packages when enabled in the workflow dispatch.
+Run the **Release PDF** workflow manually to create a release with both PDFs attached. Set `include_overleaf=true` to include the Overleaf-ready zip packages.
 
 ## License
 
